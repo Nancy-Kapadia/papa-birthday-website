@@ -5,7 +5,11 @@ import { ArrowDown, ArrowLeft, Bell, Cake, Check, ChevronLeft, ChevronRight, Cro
 const supabaseUrl = import.meta.env.VITE_SUPABASE_URL;
 const supabaseKey = import.meta.env.VITE_SUPABASE_ANON_KEY;
 const supabase = supabaseUrl && supabaseKey ? createClient(supabaseUrl, supabaseKey) : null;
-const photos = Array.from({length:12},(_,i)=>({src:`/images/image${i+1}.jpeg`, fallback:`/images/memory-${i+1}.svg`, alt:`Family memory ${i+1}`}));
+const photos = Array.from({ length: 8 }, (_, i) => ({
+  src: `${import.meta.env.BASE_URL}images/image${i + 1}.jpeg`,
+  fallback: `${import.meta.env.BASE_URL}images/memory-${i + 1}.svg`,
+  alt: `Family memory ${i + 1}`,
+}));
 const scratchWords = ['Your love is the strength of our family.','May every day bring you peace, health and happiness.','You are our hero, our guide and our forever inspiration.','The best gift is having you in our lives.'];
 const getToken = () => { let t=localStorage.getItem('papa_sender_token'); if(!t){t=crypto.randomUUID();localStorage.setItem('papa_sender_token',t);} return t; };
 
