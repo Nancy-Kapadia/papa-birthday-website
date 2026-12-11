@@ -5,7 +5,7 @@ import { ArrowDown, ArrowLeft, Bell, Cake, Check, ChevronLeft, ChevronRight, Cro
 const supabaseUrl = import.meta.env.VITE_SUPABASE_URL;
 const supabaseKey = import.meta.env.VITE_SUPABASE_ANON_KEY;
 const supabase = supabaseUrl && supabaseKey ? createClient(supabaseUrl, supabaseKey) : null;
-const photos = Array.from({ length: 8 }, (_, i) => ({
+const photos = Array.from({ length: 12 }, (_, i) => ({
   src: `${import.meta.env.BASE_URL}images/image${i + 1}.jpeg`,
   fallback: `${import.meta.env.BASE_URL}images/memory-${i + 1}.svg`,
   alt: `Family memory ${i + 1}`,
