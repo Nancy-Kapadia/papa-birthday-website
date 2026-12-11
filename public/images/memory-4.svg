@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1100" viewBox="0 0 900 1100">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#17130c"/><stop offset=".55" stop-color="#3b2b16"/><stop offset="1" stop-color="#0c0b09"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#b58c4b" stop-opacity=".48"/><stop offset="1" stop-color="#b58c4b" stop-opacity="0"/></radialGradient>
+ <pattern id="grain" width="90" height="90" patternUnits="userSpaceOnUse"><circle cx="12" cy="18" r="1" fill="#e8cf94" opacity=".22"/><circle cx="62" cy="52" r="1" fill="#e8cf94" opacity=".16"/><circle cx="39" cy="77" r=".8" fill="#e8cf94" opacity=".2"/></pattern>
+</defs>
+<rect width="900" height="1100" fill="url(#bg)"/><rect width="900" height="1100" fill="url(#glow)"/><rect width="900" height="1100" fill="url(#grain)"/>
+<circle cx="450" cy="405" r="205" fill="none" stroke="#d9b875" stroke-opacity=".55" stroke-width="2"/>
+<circle cx="450" cy="405" r="183" fill="none" stroke="#d9b875" stroke-opacity=".2"/>
+<path d="M450 180 C320 300 320 510 450 620 C580 510 580 300 450 180Z" fill="none" stroke="#d9b875" stroke-opacity=".35" stroke-width="2"/>
+<path d="M350 440 Q450 340 550 440 Q450 540 350 440Z" fill="#d9b875" fill-opacity=".13" stroke="#e8cf94" stroke-opacity=".45"/>
+<text x="450" y="760" fill="#f0dcae" font-family="Georgia,serif" font-size="48" text-anchor="middle">FOREVER PAPA</text>
+<text x="450" y="815" fill="#c0a36b" font-family="Arial,sans-serif" font-size="21" letter-spacing="5" text-anchor="middle">OUR GUIDING LIGHT</text>
+<path d="M250 870 H650" stroke="#c5a365" stroke-opacity=".5"/>
+<text x="450" y="930" fill="#a88a56" font-family="Arial,sans-serif" font-size="16" letter-spacing="4" text-anchor="middle">REPLACE WITH YOUR FAMILY PHOTO</text>
+</svg>
